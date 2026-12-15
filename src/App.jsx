@@ -7,6 +7,7 @@ import ProjectPage from "./Pages/ProjectPage";
 import Blogpage from "./Pages/Blogpage";
 import BlogPost from "./Pages/BlogPost";
 import ContactPage from "./Pages/ContactPage";
+import Bookpage from "./Pages/Bookpage";
 import Navbar from "./Components/Navbar";
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Homepage />} />
         <Route path="/project" element={<ProjectPage />} />
+        <Route path="/materials" element={<Bookpage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/blog" element={<Blogpage />} />
         <Route path="/blog/:slug" element={<BlogPost />} />

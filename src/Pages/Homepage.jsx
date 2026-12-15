@@ -38,7 +38,7 @@ const Homepage = () => {
             </h1>
             <p className="description">
               I am currently a newbie research assistant supervised by{' '}
-              <a className="intro-link" href="https://minl22.github.io/" target="_blank" rel="noopener noreferrer">Prof. Min Hun Lee</a>{' '}
+              <a className="intro-link" href="https://faculty.smu.edu.sg/profile/lee-min-6256" target="_blank" rel="noopener noreferrer">Prof. Min Hun Lee</a>{' '}
               at Singapore Management University{' '}
               <a className="intro-link" href="https://reswork.smu.edu.sg/" target="_blank" rel="noopener noreferrer">Resilient Workforces Institute</a>.{' '}
               <br/>Find me via email at{' '}

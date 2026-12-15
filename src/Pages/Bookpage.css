@@ -1,11 +1,16 @@
 .book-section {
   display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: center;
-  gap: 500px;
-  position: relative;
-  padding-top: 100px;
+  flex-direction: column;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 36px 12px 56px;
+  color: #6B5850;
+}
+
+.book-note {
+  margin: 16px 0 0;
+  font-size: 14px;
+  color: #6B5850;
 }
 
 .book-intro-title {
@@ -19,27 +24,28 @@
 }
 
 .book-intro {
-  margin-left: 150px;
-  margin-top: -70px;
-  justify-self: center;
-  align-self: center;
+  flex: 1 1 0;
+  min-width: 0;
   font-size: 14px;
   color: #6B5850;
-  line-height: 1.6;
+  line-height: 1.7;
+}
+
+.book-intro p {
+  margin: 0;
 }
 
 .book-shelf {
   position: relative;
-  right: 10.5rem;
-  bottom: 1rem;
   display: flex;
   flex-direction: row;
-  justify-content: flex-end;
+  justify-content: center;
   align-items: flex-end;
-  gap: 0.4rem;
+  gap: 4px;
+  flex-wrap: wrap;
+  row-gap: 1.2rem;
   z-index: 50;
-  height: 50%;
-  width: 15%;
+  padding: 36px 0 8px;
 }
 
 .book-vertical {
@@ -47,7 +53,7 @@
   background: #F4F0E6;
   border: 1px solid #A6B5A1;
   width: auto;
-  min-height: 250px;
+  min-height: 220px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -91,54 +97,14 @@
   border-radius: 2px;
 }
 
-.book-shelf a:nth-child(1) .book-vertical {
-  background-color: #C89E85;
-  transform: rotate(1.7deg);
-}
-
-.book-shelf a:nth-child(2) .book-vertical {
-  background-color: #C89E85;
-  transform: rotate(0.2deg);
-}
-
-.book-shelf a:nth-child(3) .book-vertical {
-  background-color: #C89E85;
-  transform: rotate(-0.8deg);
-}
-
-.book-shelf a:nth-child(4) .book-vertical {
-  background-color: #A6B5A1;
-  transform: rotate(-1.2deg);
-}
-
-.book-shelf a:nth-child(5) .book-vertical {
-  background-color: #A6B5A1;
-  transform: rotate(-2.5deg);
-}
-
-.book-shelf a:nth-child(6) .book-vertical {
-  background-color: #6B5850; 
-  transform: rotate(3deg);
-}
-
-.book-shelf a:nth-child(7) .book-vertical {
-  background-color: #C89E85;
-  transform: rotate(1.5deg);
-}
-
-
 .book-title-vertical {
   writing-mode: vertical-rl;
-  transform: rotate(0deg);
   text-align: center;
   font-weight: bold;
-  font-size: 20px;
+  font-size: 17px;
   color: #6B5850;
   line-height: 1.2;
-  padding-bottom: 10px;
-  padding-top: 10px;
-  padding-left: 10px;
-  padding-right: 10px;
+  padding: 8px 6px;
 }
 
 .book-title-vertical span {
@@ -147,27 +113,11 @@
 
 .book-author-vertical {
   writing-mode: vertical-rl;
-  transform: rotate(0deg);
   text-align: center;
-  font-size: 15px;
+  font-size: 13px;
   color: #6B5850;
   line-height: 1.1;
-  padding-top: 10px;
-  padding-left: 10px;
-  padding-right: 10px;
-  padding-bottom: 10px;
-}
-
-.book-shelf a:nth-child(1) .book-title-vertical,
-.book-shelf a:nth-child(6) .book-title-vertical  {
-  color: #F4F0E6;
-}
-
-.book-shelf a:nth-child(1) .book-author-vertical,
-.book-shelf a:nth-child(5) .book-author-vertical,
-.book-shelf a:nth-child(6) .book-author-vertical,
-.book-shelf a:nth-child(7) .book-author-vertical  {
-  color: #F4F0E6;
+  padding: 8px 6px;
 }
 
 .book-author-vertical span {
@@ -178,19 +128,8 @@
   position: relative;
   display: flex;
   align-items: flex-end;
-  justify-content: flex-end;
-  gap: 2rem;
-  width: 15%;
-}
-
-.book-bear {
-  width: 120px;
-  height: auto;
-  right: 72px;
-  position: absolute;
-  bottom: 0;
-  transform: translateY(-5px);
-  z-index: 100;
+  justify-content: center;
+  flex: 0 0 auto;
 }
 
 
@@ -198,3 +137,78 @@
 
 
 
+
+.resources-top {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 12px 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #6B5850;
+}
+
+.resources-title {
+  font-size: 25px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.resources-top p {
+  margin: 0 0 12px;
+}
+
+.paper-list {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.paper-list li {
+  margin-bottom: 8px;
+}
+
+.paper-meta {
+  display: block;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+
+.papers-sub {
+  margin: 0 0 10px;
+}
+
+/* Books: pastel rainbow order; same-author neighbors share a color */
+.book-shelf a:nth-child(1) .book-vertical { background-color: #EE8F9A; transform: rotate(2.2deg); min-height: 225px; }
+.book-shelf a:nth-child(2) .book-vertical { background-color: #F1A490; transform: rotate(2.8deg); min-height: 245px; }
+.book-shelf a:nth-child(3) .book-vertical { background-color: #F4B987; transform: rotate(0deg); min-height: 210px; }
+.book-shelf a:nth-child(4) .book-vertical { background-color: #F4DA85; transform: rotate(-0.8deg); min-height: 250px; }
+.book-shelf a:nth-child(5) .book-vertical { background-color: #DCE39A; transform: rotate(-3.9deg); min-height: 215px; }
+.book-shelf a:nth-child(6) .book-vertical { background-color: #BDD495; transform: rotate(1.8deg); min-height: 235px; }
+.book-shelf a:nth-child(7) .book-vertical { background-color: #8FD0B3; transform: rotate(0.2deg); min-height: 255px; }
+.book-shelf a:nth-child(8) .book-vertical { background-color: #8FC8C3; transform: rotate(-0.4deg); min-height: 215px; }
+.book-shelf a:nth-child(9) .book-vertical { background-color: #8EC0D4; transform: rotate(-3.9deg); min-height: 230px; }
+.book-shelf a:nth-child(10) .book-vertical { background-color: #BC95BE; transform: rotate(0deg); min-height: 205px; }
+
+.book-shelf a .book-title-vertical,
+.book-shelf a .book-author-vertical { color: #6B5850; }
+
+.book-shelf a:nth-child(1) .book-title-vertical,
+.book-shelf a:nth-child(1) .book-author-vertical,
+.book-shelf a:nth-child(2) .book-title-vertical,
+.book-shelf a:nth-child(2) .book-author-vertical,
+.book-shelf a:nth-child(7) .book-title-vertical,
+.book-shelf a:nth-child(7) .book-author-vertical,
+.book-shelf a:nth-child(10) .book-title-vertical,
+.book-shelf a:nth-child(10) .book-author-vertical { color: #FFFFFF; }
+
+
+/* Extra space before each book (px), edit freely for a looser or tighter shelf */
+.book-shelf a:nth-child(2) { margin-left: 0; }
+.book-shelf a:nth-child(3) { margin-left: 10px; }
+.book-shelf a:nth-child(4) { margin-left: 0; }
+.book-shelf a:nth-child(5) { margin-left: 16px; }
+.book-shelf a:nth-child(6) { margin-left: 2px; }
+.book-shelf a:nth-child(7) { margin-left: 8px; }
+.book-shelf a:nth-child(8) { margin-left: 0; }
+.book-shelf a:nth-child(9) { margin-left: 14px; }
+.book-shelf a:nth-child(10) { margin-left: 4px; }
