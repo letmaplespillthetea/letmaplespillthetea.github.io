@@ -8,8 +8,6 @@ body {
   margin: 0;              /* remove default browser margin */
   padding: 0;             /* remove default browser padding */
   width: 100%;            /* allow html/body to span full browser width */
-  height: 100%;           /* allow html/body to span full browser height */
-  overflow-x: hidden;     /* hide any accidental horizontal scrollbar */
   box-sizing: border-box; /* include padding/border in element’s total width */
 }
 
@@ -27,7 +25,9 @@ body {
   line-height: 1.5;
   font-weight: 400;
 
-  --main-color: #FFCCCB;
+  --main-color: #E9E2D1;
+  color: #6B5850;
+  background-color: #E9E2D1;
 
   /* These next four lines mirror html/body but can remain if some components use them */
   width: 100%;
@@ -39,11 +39,11 @@ body {
 /* 4) LINK STYLES (unchanged)                                                     */
 a {
   font-weight: 500;
-  color: #646cff;
+  color: #7A8C74;
   text-decoration: inherit;
 }
 a:hover {
-  color: #535bf2;
+  color: #667761;
 }
 
 /* 5) REMOVE FLEX-CENTERING ON <body>                                            */
@@ -71,12 +71,12 @@ button {
   font-size: 1em;
   font-weight: 500;
   font-family: inherit;
-  background-color: #1a1a1a;
+  background-color: #F4F0E6;
   cursor: pointer;
   transition: border-color 0.25s;
 }
 button:hover {
-  border-color: #646cff;
+  border-color: #7A8C74;
 }
 button:focus,
 button:focus-visible {
@@ -86,13 +86,16 @@ button:focus-visible {
 /* 8) LIGHT/DARK COLOR-SCHEME OVERRIDES (unchanged)                               */
 @media (prefers-color-scheme: light) {
   :root {
-    color: #213547;
-    background-color: #ffffff;
+    color: #6B5850;
+    background-color: #E9E2D1;
   }
   a:hover {
-    color: #747bff;
+    color: #7A8C74;
   }
   button {
-    background-color: #f9f9f9;
+    background-color: #E9E2D1;
   }
+}
+html {
+  overflow-x: hidden;
 }

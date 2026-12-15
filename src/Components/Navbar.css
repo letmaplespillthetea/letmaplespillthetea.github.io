@@ -1,30 +1,24 @@
-.navbar {
+﻿.navbar {
   position: relative;
   display: flex;
   justify-content: space-between;
   align-items: center;
   width: 100%;
-  padding: 20px 40px;
+  padding: 10px max(16px, calc((100% - 920px) / 2));
   background-color: var(--main-color);
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   font-family: 'Preahvihear', sans-serif;
   z-index: 1;
-  height: 66px;
+  height: 58px;
   overflow: hidden;
 }
 
 .navbar::after {
   content: "";
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-image: url('/texture/watercolor-noise.jpg');
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: top-flex;
-  opacity: 0.4;
+  inset: 0;
+  background: url('/navbar-watercolor.png') center / cover no-repeat;
+  opacity: 0.2;
   z-index: -1;
 }
 
@@ -35,11 +29,11 @@ body.custom-theme .navbar::after {
 .navbar-brand {
   font-size: 20px;
   font-weight: 600;
-  color: #1a202c;
+  color: #6B5850;
 }
 
 .navbar-brand:hover {
-  color: #FF4D56;
+  color: #7A8C74;
 }
 
 .navbar-left {
@@ -59,13 +53,13 @@ body.custom-theme .navbar::after {
 }
 
 .song-title {
-  color: #FF4D56;
+  color: #7A8C74;
   font-weight: 600;
 }
 
 .play-btn {
   background-color: transparent;
-  color: #FF4D56;
+  color: #7A8C74;
   border: none;
   border-radius: 12px;
   padding: 4px 10px;
@@ -75,13 +69,13 @@ body.custom-theme .navbar::after {
 }
 
 .play-btn:hover {
-  background-color: #e0434c;
+  background-color: #667761;
 }
 
 .progress-container {
   width: 100px;
   height: 6px;
-  background-color: #ffe3e1;
+  background-color: #A6B5A1;
   border-radius: 10px;
   overflow: hidden;
   margin-left: 8px;
@@ -89,7 +83,7 @@ body.custom-theme .navbar::after {
 
 .progress-bar {
   height: 100%;
-  background-color: #FF4D56;
+  background-color: #7A8C74;
   transition: width 0.4s ease;
 }
 
@@ -101,10 +95,12 @@ body.custom-theme .navbar::after {
 .navbar-links a {
   text-decoration: none;
   font-size: 14px;
-  color: #1a202c;
+  color: #6B5850;
   font-weight: 400;
 }
 
 .navbar-links a:hover {
   text-decoration: underline;
 }
+
+

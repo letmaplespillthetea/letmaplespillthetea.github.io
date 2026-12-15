@@ -7,7 +7,7 @@ const themeUtils = () => {
   useEffect(() => {
     const isBlogPost = location.pathname.startsWith("/blog/");
     if (!isBlogPost) {
-      document.documentElement.style.setProperty("--main-color", "#FFCCCB");
+      document.documentElement.style.setProperty("--main-color", "#E9E2D1");
       document.body.classList.remove("custom-theme");
     }
   }, [location.pathname]);

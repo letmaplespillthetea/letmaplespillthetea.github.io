@@ -17,7 +17,7 @@
 
 .arts-header p {
   margin: 0;
-  color: #666;
+  color: #6B5850;
 }
 
 .art-grid {
@@ -27,7 +27,7 @@
 }
 
 .art-card {
-  background: #fff;
+  background: #F4F0E6;
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 6px 18px rgba(0,0,0,0.06);
@@ -41,7 +41,7 @@
   aspect-ratio: 4 / 5;
   overflow: hidden;
   object-fit: contain;
-  background: #000;
+  background: #3A332D;
 }
 
 .art-img {
@@ -71,5 +71,5 @@
 .art-body p {
   margin: 4px 0 0 0;
   font-size: 0.9rem;
-  color: #555;
+  color: #6B5850;
 }

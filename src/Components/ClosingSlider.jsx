@@ -2,9 +2,39 @@ import React, { useState, useRef } from 'react';
 import './ClosingSlider.css';
 
 const textSlides = [
-  "I love understanding the math and hardware pipeline behind computer graphics, rather than treating them as a black box, as if the artist’s intention were embedded in every stroke.", 
-  "I believe computer science is both creative and technical. My own journey has shown me how maths, algorithms, and art can intertwine, and how the right code can create a complete work of beauty.",
-  "“Without any intentional, fancy way of adjusting yourself, to express yourself as you are is the most important thing.”\n — Shunryu Suzuki, Zen Mind, Beginner’s Mind (1970)"
+  (
+    <div>
+      AI is changing people's lives faster than laws can protect them. <br/> I see it amplifying <a className="intro-link" href="https://arxiv.org/pdf/2008.07341" target="_blank" rel="noopener noreferrer">existing inequality</a>. I have experienced that inequality myself,<br/>but I've been privileged enough to study it systematically, hopefully even as a career.<br/>My lifelong hope is to learn how algorithms can support marginalized communities.
+      <div className="keywords-wrap">
+        <div className="keywords-block">
+          <span className="keywords-title">Research Interests</span>
+          <ul className="keywords-list">
+            <li>Human-AI interaction in decision making</li>
+            <li>Explainable and trustworthy AI</li>
+            <li>Operational AI ethics</li>
+            <li>AI for social good</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  ),
+  (
+    <div style={{ textAlign: 'left' }}>
+      <strong style={{ color: '#7A8C74' }}>"Who does our technology actually serve?" </strong>
+      It's critical to consider:
+      <ul className="consider-list">
+        <li data-num="(1)">the psychology that misleads researchers and end users into over-relying on possibly hallucinating black-box models,</li>
+        <li data-num="(2)">the invisible labor costs and environmental costs that only humans, not algorithms, can identify,</li>
+        <li data-num="(3)">who benefits and who bears the consequences when AI's promise is oversold, and how that deepens inequality.</li>
+      </ul>
+    </div>
+  ),
+  (
+    <figure className="quote">
+      <blockquote>The world's evaluations of an individual's social worth, like the slits in my eyeballs, change with time and circumstance. In point of fact my pupil-slits vary but modestly between broad and narrow, but mankind's judgements turn somersaults and cartwheels for no conceivable reason.</blockquote>
+      <figcaption>— <span className="quote-author">Natsume Sōseki</span>, <cite>I Am a Cat</cite> /ᐠ - ˕ -マ (1905–1906)</figcaption>
+    </figure>
+  )
 ];
 
 const ClosingSlider = () => {
@@ -22,14 +52,15 @@ const ClosingSlider = () => {
   return (
     <div className="closing-slider" ref={sliderRef}>
         <div className="slide-wrapper">
-            <p className="closing-text">
-                {textSlides[index].split('\n').map((line, i) => (
-                    <React.Fragment key={i}>
-                    {line}
-                    <br />
-                    </React.Fragment>
-                ))}
-            </p>
+            {textSlides.map((slide, i) => (
+                <div
+                    key={i}
+                    className={`closing-text slide ${i === index ? 'active' : ''}`}
+                    aria-hidden={i !== index}
+                >
+                    {slide}
+                </div>
+            ))}
         </div>
         <div className="nav-controls">
             <button className="arrow left" onClick={prevSlide}>&lt;</button>

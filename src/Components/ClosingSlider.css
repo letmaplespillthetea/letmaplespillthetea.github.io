@@ -1,12 +1,15 @@
 .closing-slider {
-  text-align: right;
-  max-width: 500px;
+  text-align: center;
+  width: 100%;
+  max-width: 720px;
+  min-width: 0;
   font-size: 14px;
-  color: #4a5568;
+  color: #6B5850;
   position: relative;
 }
 
 .closing-text {
+  line-height: 1.7;
   transition: opacity 0.3s ease-in-out;
   min-height: 3rem;
 }
@@ -16,7 +19,7 @@
   align-items: center;
   justify-content: center;
   gap: 1rem;
-  margin-top: 1rem;
+  margin-top: 0.5rem;
 }
 
 .arrow {
@@ -26,7 +29,7 @@
   border: none;
   font-size: 1.5rem;
   cursor: pointer;
-  color: #FF4D56;
+  color: #7A8C74;
   transition: transform 0.2s ease;
 }
 
@@ -35,7 +38,7 @@
 }
 
 .dots {
-  margin-top: 12px;
+  margin-top: 8px;
   display: flex;
   justify-content: center;
   gap: 8px;
@@ -46,12 +49,127 @@
   width: 12px;
   height: 12px;
   border-radius: 99%;
-  background-color: #bbb;
+  background-color: #A6B5A1;
   border: none;
   cursor: pointer;
   transition: background-color 0.3s ease;
 }
 
 .dot.active {
-  background-color: #FF4D56;
+  background-color: #7A8C74;
+}
+
+.keywords-block {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  text-align: left;
+}
+
+.keywords-title {
+  color: #7A8C74;
+  font-weight: 700;
+}
+
+.keywords-list {
+  display: inline-block;
+  text-align: left;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.keywords-list li::marker {
+  color: #7A8C74;
+}
+
+
+.consider-list {
+  list-style: none;
+  margin: 8px 50px 0 50px;
+  padding: 0;
+}
+
+.consider-list li {
+  position: relative;
+  padding-left: 32px;
+}
+
+.consider-list li::before {
+  content: attr(data-num);
+  position: absolute;
+  left: 0;
+  color: #7A8C74;
+  font-weight: 700;
+}
+
+.quote {
+  position: relative;
+  margin: 0;
+  padding: 0 90px;
+  text-align: center;
+}
+
+.quote blockquote {
+  margin: 0;
+  font-style: italic;
+}
+
+.quote::before,
+.quote blockquote::after {
+  color: #A6B5A1;
+  font-family: Georgia, serif;
+  font-size: 48px;
+  font-style: normal;
+  line-height: 1;
+}
+
+.quote::before {
+  content: "“";
+  position: absolute;
+  top: -8px;
+  left: 64px;
+}
+
+.quote blockquote::after {
+  content: "”";
+  position: absolute;
+  margin-left: 18px;
+  margin-top: 0;
+}
+
+.quote figcaption {
+  margin-top: 2px;
+  padding-top: 12px;
+  text-align: right;
+}
+
+.quote-author {
+  color: #7A8C74;
+  font-weight: 700;
+}
+
+.keywords-wrap {
+  margin-top: 10px;
+}
+
+/* All slides share one grid cell, so the box is as tall as the tallest slide
+   and the arrows never move when switching slides. */
+.slide-wrapper {
+  display: grid;
+}
+
+.slide {
+  grid-area: 1 / 1;
+  visibility: hidden;
+  opacity: 0;
+}
+
+.slide.active {
+  visibility: visible;
+  opacity: 1;
+}
+
+.slide:has(.quote),
+.slide:has(.consider-list) {
+  align-self: center;
 }

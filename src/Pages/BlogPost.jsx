@@ -11,17 +11,17 @@ extend([a11yPlugin]);
 const BlogPost = () => {
   const { slug } = useParams();
   const post = posts.find((p) => p.slug === slug);
-  const [textColor, setTextColor] = useState("#000");
+  const [textColor, setTextColor] = useState("#6B5850");
 
   if (!post) return <p>404 Not Found</p>;
 
   const Component = post.component;
 
   const getReadableTextColor = (bgHex) => {
-    const whiteContrast = colord(bgHex).contrast("#ffffff"); 
-    const blackContrast = colord(bgHex).contrast("#040720"); 
+    const whiteContrast = colord(bgHex).contrast("#F4F0E6"); 
+    const blackContrast = colord(bgHex).contrast("#3A332D"); 
 
-    return whiteContrast > blackContrast ? "#ffffff" : "#40720";
+    return whiteContrast > blackContrast ? "#F4F0E6" : "#3A332D";
   };
 
  useEffect(() => {
@@ -39,7 +39,7 @@ const BlogPost = () => {
 
           const base = colord(color.hex);
           const light = base.lighten(0.3).toHex();
-          const white = '#fff';
+          const white = '#F4F0E6';
           const textColor = getReadableTextColor(color.hex);
 
           setTextColor(textColor);
@@ -54,15 +54,15 @@ const BlogPost = () => {
         })
         .catch(() => {
           if (!isMounted) return;
-          document.documentElement.style.setProperty("--main-color", "#FFCCCB");
+          document.documentElement.style.setProperty("--main-color", "#E9E2D1");
           document.body.classList.remove("custom-theme");
         });
     };
 
     return () => {
       isMounted = false;
-      document.documentElement.style.setProperty("--main-color", "#FFCCCB");
-      document.documentElement.style.setProperty("--theme-bg", "#FFCCCB");
+      document.documentElement.style.setProperty("--main-color", "#E9E2D1");
+      document.documentElement.style.setProperty("--theme-bg", "#E9E2D1");
       document.body.classList.remove("custom-theme");
     };
   }, [post.thumbnail]);

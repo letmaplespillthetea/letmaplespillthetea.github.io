@@ -1,6 +1,6 @@
 :root {
-  --theme-bg: #ffffff;
-  --theme-text: #1f2937;
+  --theme-bg: #F4F0E6;
+  --theme-text: #6B5850;
 }
 
 .blog-post-wrapper {
@@ -59,7 +59,7 @@
 
 .blog-post-info {
   font-size: 0.9rem;
-  color: #6b7280;
+  color: #6B5850;
   display: flex;
   justify-content: space-between;
   margin: 0.5rem 0;
@@ -68,14 +68,14 @@
 }
 
 .blog-post-subtitle {
-  color: #4b5563;
+  color: #6B5850;
   font-size: 1.05rem;
   margin-top: 0.75rem;
   font-style: italic;
 }
 
 .blog-post-source a {
-  color: #4f46e5;
+  color: #7A8C74;
   text-decoration: underline;
   font-weight: 500;
 }
