@@ -1,0 +1,110 @@
+/* Responsive overrides – loaded last so these win over the page stylesheets. */
+
+img, video { max-width: 100%; }
+
+@media (max-width: 800px) {
+  .projects-page { padding: 10px 16px 60px; }
+  .project-card { padding-left: 24px; padding-right: 24px; }
+  .arts-page, .art-grid { padding-left: 12px; padding-right: 12px; }
+  .art-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  h1 { font-size: 2.2em; }
+
+  /* Navbar: shrink brand and links so they fit on one row */
+  .navbar { padding: 10px 12px; }
+  .navbar-brand { font-size: 16px; white-space: nowrap; }
+  .navbar-links { gap: 14px; }
+  .navbar-links a { font-size: 13px; }
+  .music-bar { display: none; }
+
+  /* Homepage intro: stack photo above text */
+  .intro-section { padding: 0 8px; flex-direction: column; align-items: center; }
+  .intro-left { align-self: center; text-align: center; }
+  .intro-arrow { display: none; }
+  .intro-right { flex: 1 1 auto; width: 100%; }
+  .cv-link { margin: 8px auto 0; width: auto; }
+  .intro-left { margin-bottom: 28px; }
+  .hello-text { text-align: center; }
+  .intro-heading { text-align: center; }
+  .description { max-width: 100%; }
+  .gif-section { gap: 1rem; }
+  .gif-item { height: 100px; }
+  .gif-item:hover { transform: none; }
+
+  /* Closing slider: let grid/flex children shrink so text wraps instead of being clipped */
+  .homepage { padding: 8px 14px; }
+  .work-title { font-size: 20px; }
+  .slide-wrapper { grid-template-columns: minmax(0, 1fr); }
+  .slide, .closing-text, .keywords-block { min-width: 0; max-width: 100%; }
+  .keywords-block { flex-wrap: wrap; justify-content: center; }
+  .consider-list { margin: 8px 0 0; }
+  .homepage, .homepage * { overflow-wrap: anywhere; }
+  .quote { padding: 0 36px; }
+  .quote::before { left: 4px; }
+  .consider-list { padding-left: 8px; }
+
+  /* Past projects timeline */
+  .timeline-item { grid-template-columns: 52px 1fr; column-gap: 8px; }
+  .timeline-item::before { left: 44px; }
+  .timeline-marker { padding-right: 18px; }
+  .timeline-date { font-size: 13px; }
+  .timeline-dot { width: 14px; height: 14px; }
+  .past-card { padding: 16px; }
+
+  /* Blog cards stack vertically */
+  .postcard-container {
+    flex-direction: column;
+    width: 92%;
+    height: auto;
+    padding: 1rem;
+    margin-top: 4vh;
+    margin-bottom: 4vh;
+  }
+  .postcard-content { width: 100%; height: auto; }
+  .postcard-content::before,
+  .postcard-content::after { width: 100%; }
+
+  /* Blog post: cover image must not overflow the viewport */
+  .blog-post-image-container { width: 100vw; max-width: 100vw; }
+  .blog-post-cover { height: 200px; }
+
+  /* Materials page */
+  .book-section, .resources-top { padding-left: 16px; padding-right: 16px; }
+  .learning-card { flex-basis: 100%; }
+}
+
+/* Bookshelf: stay on one row and shrink proportionally with the screen width.
+   --u is "1px of the desktop layout" (shelf is designed for ~720px wide). */
+@media (max-width: 720px) {
+  .book-shelf {
+    --u: calc((100vw - 24px) / 720);
+    flex-wrap: nowrap;
+    gap: calc(4 * var(--u));
+    padding-top: calc(36 * var(--u));
+  }
+  .book-shelf a { flex: 0 0 auto; }
+  .book-vertical { min-height: 0; padding: calc(6 * var(--u)) 0; border-width: max(1px, calc(1 * var(--u))); }
+  .book-vertical:hover { border-width: max(1px, calc(5 * var(--u))); }
+  .book-title-vertical { font-size: calc(17 * var(--u)); padding: calc(8 * var(--u)) calc(6 * var(--u)); }
+  .book-author-vertical { font-size: calc(13 * var(--u)); padding: calc(8 * var(--u)) calc(6 * var(--u)); }
+
+  .book-shelf a:nth-child(1) .book-vertical  { min-height: calc(225 * var(--u)); }
+  .book-shelf a:nth-child(2) .book-vertical  { min-height: calc(245 * var(--u)); }
+  .book-shelf a:nth-child(3) .book-vertical  { min-height: calc(210 * var(--u)); }
+  .book-shelf a:nth-child(4) .book-vertical  { min-height: calc(250 * var(--u)); }
+  .book-shelf a:nth-child(5) .book-vertical  { min-height: calc(215 * var(--u)); }
+  .book-shelf a:nth-child(6) .book-vertical  { min-height: calc(235 * var(--u)); }
+  .book-shelf a:nth-child(7) .book-vertical  { min-height: calc(255 * var(--u)); }
+  .book-shelf a:nth-child(8) .book-vertical  { min-height: calc(215 * var(--u)); }
+  .book-shelf a:nth-child(9) .book-vertical  { min-height: calc(230 * var(--u)); }
+  .book-shelf a:nth-child(10) .book-vertical { min-height: calc(205 * var(--u)); }
+
+  .book-shelf a:nth-child(3)  { margin-left: calc(10 * var(--u)); }
+  .book-shelf a:nth-child(5)  { margin-left: calc(16 * var(--u)); }
+  .book-shelf a:nth-child(6)  { margin-left: calc(2 * var(--u)); }
+  .book-shelf a:nth-child(7)  { margin-left: calc(8 * var(--u)); }
+  .book-shelf a:nth-child(9)  { margin-left: calc(14 * var(--u)); }
+  .book-shelf a:nth-child(10) { margin-left: calc(4 * var(--u)); }
+}

@@ -1,6 +1,6 @@
 # ✩°𓏲⋆🍁🐈🍂. ⋆⸜ 🍵✮˚
 
-LOLOL I already talked too much in [the website](https://letmaplespillthetea.github.io/). Here is a non-talkative, minimalistic guide to run and build this repo like a dev!
+LOLOL, I already talked too much on [the website](https://letmaplespillthetea.github.io/). Here is a non-talkative, minimalistic guide to running and building this repo like a dev!
 
 ## Run
 
@@ -19,4 +19,3 @@ npm run dev
 npm run build    # output to dist/
 npm run deploy   # publish to GitHub Pages
 ```
-
