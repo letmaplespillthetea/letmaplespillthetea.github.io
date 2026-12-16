@@ -93,7 +93,8 @@ const projects = [
     date: "12/2025",
     title: "Cardio Graph RAG-X: OCR-Enhanced and Explainable Graph Retrieval-Augmented Generation for Heart Failure",
     tags: ["VI", "Explainable AI", "Applied Machine Learning", "Medical AI"],
-    desc: "Project for 2025 Advanced Topics on Information Systems, done as a group project.",
+    desc: "[Report](https://drive.google.com/file/d/166LJWnPNAonXJ1yEP50C6Q7G0WW5NdMs/view?usp=sharing) for 2025 Advanced Topics on Information Systems, done as a group project.",
+    repo: "https://github.com/datmieu204/CGX",
     slide: "https://www.canva.com/design/DAG6sAdWBzk/b_q-CLIpmiFATpY0dHob6A/view?embed",
   },
   {
@@ -187,24 +188,15 @@ export default function ProjectPage() {
   return (
     <main className="projects-page">
 
-      <div className="heading-row">
-        <button
-          type="button"
-          className="projects-heading"
-          aria-expanded={showCurrent}
-          onClick={() => setShowCurrent((v) => !v)}
-        >
-          Current Project
-        </button>
-        <button
-          type="button"
-          className="heading-toggle"
-          aria-label="Toggle Current Project"
-          onClick={() => setShowCurrent((v) => !v)}
-        >
-          <span className={`heading-chevron ${showCurrent ? 'open' : ''}`} aria-hidden="true">▾</span>
-        </button>
-      </div>
+      <button
+        type="button"
+        className="projects-heading"
+        aria-expanded={showCurrent}
+        onClick={() => setShowCurrent((v) => !v)}
+      >
+        Current Project
+        <span className={`heading-chevron ${showCurrent ? 'open' : ''}`} aria-hidden="true">▾</span>
+      </button>
       {showCurrent && (
       <section className="current-projects">
         <FilterBar items={currentProjects} active={filterCurrent} onChange={setFilterCurrent} />
@@ -233,24 +225,15 @@ export default function ProjectPage() {
       </section>
       )}
 
-      <div className="heading-row">
-        <button
-          type="button"
-          className="projects-heading"
-          aria-expanded={showPast}
-          onClick={() => setShowPast((v) => !v)}
-        >
-          Past Projects
-        </button>
-        <button
-          type="button"
-          className="heading-toggle"
-          aria-label="Toggle Past Projects"
-          onClick={() => setShowPast((v) => !v)}
-        >
-          <span className={`heading-chevron ${showPast ? 'open' : ''}`} aria-hidden="true">▾</span>
-        </button>
-      </div>
+      <button
+        type="button"
+        className="projects-heading"
+        aria-expanded={showPast}
+        onClick={() => setShowPast((v) => !v)}
+      >
+        Past Projects
+        <span className={`heading-chevron ${showPast ? 'open' : ''}`} aria-hidden="true">▾</span>
+      </button>
       {showPast && (
       <section className="projects-grid">
         <FilterBar items={projects} active={filterPast} onChange={setFilterPast} />
@@ -312,7 +295,7 @@ export default function ProjectPage() {
                     onClick={() => openSlide(p.slide)}
                     aria-label={`Open slideshow for ${p.title}`}
                   >
-                    View slideshow
+                    Slideshow
                   </button>
                 )}
               </div>

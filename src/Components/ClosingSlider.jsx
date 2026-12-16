@@ -4,7 +4,9 @@ import './ClosingSlider.css';
 const textSlides = [
   (
     <div>
-      AI is changing people's lives faster than laws can protect them. <br/> I see it amplifying <a className="intro-link" href="https://arxiv.org/pdf/2008.07341" target="_blank" rel="noopener noreferrer">existing inequality</a>. I have experienced that inequality myself,<br/>but I've been privileged enough to study it systematically, hopefully even as a career.<br/>My lifelong hope is to learn how algorithms can support marginalized communities.
+      <div className="intro-box">
+        AI is changing people's lives faster than laws can protect them. I see it amplifying <a className="intro-link" href="https://arxiv.org/pdf/2008.07341" target="_blank" rel="noopener noreferrer">existing inequality</a>. I have experienced that inequality myself, but I've been privileged enough to study it systematically, hopefully even as a career. My lifelong hope is to learn how algorithms can support marginalized communities.
+      </div>
       <div className="keywords-wrap">
         <div className="keywords-block">
           <span className="keywords-title">Research Interests</span>

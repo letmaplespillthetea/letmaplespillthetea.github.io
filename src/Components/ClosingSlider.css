@@ -152,6 +152,12 @@
   margin-top: 10px;
 }
 
+.intro-box {
+  width: 580px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
 /* All slides share one grid cell, so the box is as tall as the tallest slide
    and the arrows never move when switching slides. */
 .slide-wrapper {

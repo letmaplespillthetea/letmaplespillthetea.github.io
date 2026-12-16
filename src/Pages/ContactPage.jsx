@@ -11,8 +11,8 @@ const ContactPage = () => {
 
       <p>
         I'm always open to collaboration and conversation about Ethical AI and Human-AI Interaction.
-        <br/>I also love to spill my tea and to join your tea-yapping sessions on anime, music, art, societal problems like
-        inequality, public health, or climate change, etc. If you share these interests, you're my friend, no further
+        I also love to spill my tea and to join your tea-yapping sessions on anime, music, art, societal problems like
+        inequality, public health, or global warming, etc. If you share these interests, you're my friend, no further
         explanation needed ᕙ( •̀ ᗜ •́ )ᕗ⋆˙⟡ !!!<br /><br/>
         You can always find me via email at{' '}
         <a className="intro-link" href="mailto:letam166204@gmail.com">letam166204@gmail.com</a>, or on

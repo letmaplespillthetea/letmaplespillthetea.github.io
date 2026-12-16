@@ -19,7 +19,7 @@ const Homepage = () => {
               </div>
             </div>
             <div className="cv-link">
-              <a className="intro-link" href="/cv.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+              <a className="intro-link" href="https://drive.google.com/file/d/1V5WG2Y7X7HNYT9Mh-W0s5qauPsB-Tt71/view?usp=sharing" target="_blank" rel="noopener noreferrer">CV</a>
               <span style={{ margin: '0 10px' }}>·</span>
               <a className="intro-link" href="https://github.com/letmaplespillthetea" target="_blank" rel="noopener noreferrer">GitHub</a>
             </div>

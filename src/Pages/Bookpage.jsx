@@ -54,21 +54,20 @@ const books = [
   }
 ]
 
-const conferences = [
+const learning = [
   {
-    name: "ACM FAccT",
-    full: "Conference on Fairness, Accountability, and Transparency",
-    link: "https://facctconference.org/2026/acceptedpapers.html",
+    name: "Pencil Philosophy",
+    link: "https://www.pencilphilosophy.com/",
+    img: "/thumbs/pencil-philosophy.png",
+    tag: "Liberal arts for Vietnamese youth",
+    desc: "I was a student in 2025. Those 10 eye-opening seminars were where I first learned about society's issues systematically. In 2026 I became an organizer, hoping to help other youth who are curious about the world but need a little help to start, just like me a year before.",
   },
   {
-    name: "IJCAI Special Track on AI and Social Good",
-    full: "International Joint Conference on Artificial Intelligence",
-    link: "https://2026.ijcai.org/accepted-papers/?ijtrack=special-track-on-ai-and-social-good",
-  },
-  {
-    name: "EAAMO",
-    full: "Equity and Access in Algorithms, Mechanisms, and Optimization",
-    link: "https://conference2026.eaamo.org/accepted_papers/",
+    name: "School for Poetic Computation",
+    link: "https://sfpc.study/",
+    img: "/thumbs/sfpc.jpg",
+    tag: "Technology, approached poetically",
+    desc: "As the name says, they approach technology from a poetic, non-conventional perspective. You don't need much formal knowledge to join. When they say the classes are open to everyone, they literally mean it, regardless of background, race, or gender. They offer very generous scholarships too!",
   },
 ]
 
@@ -76,30 +75,32 @@ export default function Bookpage() {
   return (
     <>
     <section className="resources-top">
-      <div className="resources-title">Conferences</div>
-      <p className="papers-sub">Conferences where I can find inspiring researchers and work:</p>
-      <ol className="paper-list">
-        {conferences.map((c) => (
-          <li key={c.link}>
-            <a className="intro-link" href={c.link} target="_blank" rel="noopener noreferrer">{c.name}</a>
-            <span className="paper-meta">{c.full}</span>
-          </li>
+      <p className="materials-lead">Knowledge should not be gatekept. I love to overshare where my source of knowledge comes from ദ്ദി՞ ' ꒳ ' ՞𐦯✧!</p>
+      <p>
+        Beyond the academic materials that shape me professionally, my life direction is also shaped by the people I meet,
+        the volunteer work I do, and the media I consume. I do these things first and foremost to feel alive and to search for meaning in my life.
+        I don't think of them as work or as being productive, yet they have gradually made me want to pursue a career where the core value is building a more ethical society.
+        I'm deeply thankful to all the wonderful people who let me join their classes for free, or for just a very small fee.
+      </p>
+      <div className="learning-cards">
+        {learning.map((c) => (
+          <a key={c.link} className="learning-card" href={c.link} target="_blank" rel="noopener noreferrer">
+            <img className="learning-img" src={c.img} alt={c.name} />
+            <span className="learning-name">{c.name}</span>
+            <span className="learning-tag">{c.tag}</span>
+            <span className="learning-desc">{c.desc}</span>
+          </a>
         ))}
-      </ol>
+      </div>
     </section>
 
     <section className="book-section">
-      <div className="book-intro">
-        <div className="resources-title">Books</div>
-        <div>
-          <p>
-            I love books! I don’t stick to one genre. I read stories, essays, and everything in between.
-            Even with books I don’t fully understand, coming back to them later with 
-            a more mature perspectives, and seeing how my understanding has changed, 
-            is part of the fun. It feels like a new life achievement unlocked!
-          </p>
-        </div>
-      </div>
+      <p className="materials-lead">Come and take a look at my bookshelf ✦</p>
+      <p className="book-intro-text">
+        I love books! I don’t stick to one genre. I love stories, essays, and everything in between.
+        Even with books I don’t fully understand, coming back to them later with a more mature perspective
+        and seeing how my understanding has changed is part of the fun. It feels like a new life achievement unlocked!
+      </p>
 
       <p className="book-note">sooooo, here are some of my book recommendation 👇(゜ω゜)=👇</p>
 
