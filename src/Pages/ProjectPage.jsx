@@ -2,11 +2,13 @@
 import React, { useState } from "react";
 import "./Projectpage.css";
 
-// Renders **bold** and [text](url) inside plain description strings.
+// Renders **bold**, *italic* and [text](url) inside plain description strings.
 const renderText = (text) =>
-  text.split(/(\*\*.+?\*\*|\[[^\]]+\]\([^)]+\))/g).map((part, i) => {
+  text.split(/(\*\*.+?\*\*|\*[^*]+\*|\[[^\]]+\]\([^)]+\))/g).map((part, i) => {
     const bold = part.match(/^\*\*(.+)\*\*$/);
     if (bold) return <strong key={i}>{renderText(bold[1])}</strong>;
+    const italic = part.match(/^\*([^*]+)\*$/);
+    if (italic) return <em key={i}>{italic[1]}</em>;
     const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
     if (link) {
       return (
@@ -28,9 +30,10 @@ const isLang = (t) => t.length <= 2;
 
 const TOPIC_NOTES = {
   "Interactive Computer Graphics": [
-    "Yes I used to consider pursuing computer graphics as a career. I'm amazed at how math and algorithms enhance visual effects we see in movies and animation. I stepped into the field hoping to help artists open doors for their imagination, and perhaps to become a technical artist myself.",
-    "However, the current field is highly hyped over Generative AI, which is widely controversial. Does it in fact help or harm artists? It not only takes away the joy of the creative process but also job opportunities, pushing artists into a difficult position. My heart breaks every time I hear how AI has affected their lives. Some quit their jobs. Some are artists I admire. Some are even my friends.",
-    "I still love computer graphics, but I don't want to be part of the hype that harms artists. I know there is exciting and thoughtful research on using AI in art. But no technical advance fixes the core problem on its own. Artists need laws and safeguards that protect their consent and their ownership of their own work.",
+    "I used to consider pursuing computer graphics as a career. I'm amazed at how math and algorithms power the visual effects we see in movies and animation. I stepped into the field hoping to help artists open doors for their imagination, and perhaps to become a technical artist myself.",
+    "However, the field is now heavily hyped around generative AI, which is widely controversial. Does it actually help artists, or harm them? I know some artists benefit from the growth of this technology. But having grown up in a developing country where art receives little attention from the government and the public, I worry that before technology can ever lift art up, artists will already have borne too many consequences. Art is already poorly respected, and the job market has become even more saturated since the rise of generative AI images. Artists are forced to prioritize quantity over quality, producing AI-assisted work that satisfies clients rather than nurturing their own artistic growth.",
+    "Despite both being essential to humankind, art and technology are far from equal in income and in how society values them. Even within the art community, there is inequality between artists themselves: those who *can* afford to survive the AI race versus those who *cannot*, and those whose work is produced faster with AI versus those whose work is fed into AI without their consent, without any money flowing back to them. My heart breaks every time I hear how AI has affected their lives. Some have quit their jobs. Some are artists I admire. Some are even my friends.",
+    "I still love computer graphics, but no technical advance can fix this core problem on its own. Artists need laws and safeguards that protect their consent and their ownership of their work.",
   ]
 };
 
@@ -58,7 +61,7 @@ function FilterBar({ items, active, onChange }) {
     </div>
     {note && (
       <div className="topic-note">
-        {note.map((para, i) => <p key={i}>{para}</p>)}
+        {note.map((para, i) => <p key={i}>{renderText(para)}</p>)}
       </div>
     )}
     </>
