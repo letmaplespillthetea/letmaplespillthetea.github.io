@@ -6,6 +6,8 @@ LOLOL, I already talked too much on [the website](https://letmaplespillthetea.gi
 
 Requires [Node.js](https://nodejs.org).
 
+Now open your terminal and type the following commands one by one:
+
 ```bash
 git clone https://github.com/letmaplespillthetea/letmaplespillthetea.github.io.git
 cd letmaplespillthetea.github.io
