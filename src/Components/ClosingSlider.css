@@ -102,6 +102,12 @@
   font-weight: 700;
 }
 
+.quote-lead {
+  margin: 0 0 14px;
+  padding: 0 64px;
+  text-align: left;
+}
+
 .quote {
   position: relative;
   margin: 0;

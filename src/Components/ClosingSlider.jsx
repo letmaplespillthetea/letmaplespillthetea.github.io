@@ -32,10 +32,15 @@ const textSlides = [
     </div>
   ),
   (
-    <figure className="quote">
-      <blockquote>The world's evaluations of an individual's social worth, like the slits in my eyeballs, change with time and circumstance. In point of fact my pupil-slits vary but modestly between broad and narrow, but mankind's judgements turn somersaults and cartwheels for no conceivable reason.</blockquote>
-      <figcaption>— <span className="quote-author">Natsume Sōseki</span>, <cite>I Am a Cat</cite> /ᐠ - ˕ -マ (1905–1906)</figcaption>
-    </figure>
+    <div>
+      <p className="quote-lead">
+        Before we hand our decision-making to machines that learn from us, it helps to remember how fickle our judgements already are. As a cat once put it:
+      </p>
+      <figure className="quote">
+        <blockquote>The world's evaluations of an individual's social worth, like the slits in my eyeballs, change with time and circumstance. In point of fact my pupil-slits vary but modestly between broad and narrow, but mankind's judgements turn somersaults and cartwheels for no conceivable reason.</blockquote>
+        <figcaption>— <span className="quote-author">Natsume Sōseki</span>, <cite>I Am a Cat</cite> /ᐠ - ˕ -マ (1905–1906)</figcaption>
+      </figure>
+    </div>
   )
 ];
 
